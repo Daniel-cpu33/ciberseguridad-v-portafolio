@@ -1,5 +1,6 @@
 _build/
 _preview/
+_moodle/
 *.pyc
 __pycache__/
 Thumbs.db
