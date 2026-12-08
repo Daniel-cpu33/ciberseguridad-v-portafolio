@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Conclusiones y reflexiones finales del curso Ciberseguridad V.">
+<title>Conclusiones del curso · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Portada</a>
+        <a href="curso.html">Curso</a>
+        <a href="estudiante.html">Estudiante</a>
+        <a href="actividades.html">Actividades</a>
+        <a href="material.html">Material</a>
+        <a href="conclusiones.html" aria-current="page">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Cierre del curso</p>
+    <h1>Conclusiones del curso</h1>
+    <p>Síntesis de los aprendizajes construidos durante Ciberseguridad V y reflexión sobre su proyección académica y profesional.</p>
+  </div>
+</section>
+<section class="section bg-white">
+  <div class="wrap">
+    <div class="prose reveal" style="max-width:84ch">
+      <h2>CONCLUSIONES DEL CURSO</h2>
+      <p>Al finalizar Ciberseguridad V puedo afirmar que el curso cambió mi forma de entender el desarrollo de software. Antes pensaba en la seguridad como una etapa posterior, algo que se revisaba cuando la aplicación ya funcionaba. Hoy entiendo que es una propiedad que se diseña, se implementa, se prueba y se mantiene a lo largo de todo el ciclo de vida.</p>
+      <p>El recorrido comenzó con los servicios de Internet. Los laboratorios de HTTP, HTTPS, TLS y análisis de tráfico me mostraron, con evidencia visible en Wireshark, la diferencia entre transmitir información en texto plano y hacerlo bajo un canal cifrado. Herramientas como Postman, Nmap y OWASP ZAP dejaron de ser nombres abstractos y se convirtieron en instrumentos para descubrir la superficie de exposición de un sistema, interpretar configuraciones y detectar controles ausentes.</p>
+      <p>El estudio de la inyección SQL fue uno de los momentos más significativos. Reproducir en un entorno autorizado cómo una comilla mal manejada abre la puerta a la base de datos, y cómo una tautología o un comentario permiten evadir la autenticación, hizo tangible un riesgo que suele explicarse solo en teoría. La conclusión es clara: la defensa no está en ocultar los errores, sino en separar código y datos mediante consultas parametrizadas, validar la entrada y aplicar el mínimo privilegio.</p>
+      <p>El proyecto semestral English Panamá integró todos los módulos. Diseñar una plataforma para menores de edad obligó a pensar en la minimización de datos, la separación de funciones, la autenticación multifactor, las sesiones cortas y la auditoría. Implementar el backend en Node.js y MySQL, y luego auditarlo con npm audit, node --check y análisis por patrones, me enseñó que la seguridad se demuestra con evidencia: hallazgos, correcciones, pruebas y resultados antes y después. También aprendí que documentar las limitaciones y el trabajo pendiente es parte de una entrega profesional.</p>
+      <p>Más allá de las herramientas, el curso me dejó una forma de pensar. Zero Trust y el mínimo privilegio no son solo configuraciones: son criterios para preguntar, ante cada acceso, quién lo necesita, para qué, durante cuánto tiempo y cómo se registra. La separación de funciones y la revisión por pares reducen el impacto de un error o de una cuenta comprometida. La seguridad es, en buena medida, una disciplina de límites bien diseñados.</p>
+      <p>También comprendí la dimensión ética y organizacional. Una prueba de penetración solo tiene sentido en un entorno autorizado; un hallazgo debe comunicarse con responsabilidad; una credencial o un dato personal exige confidencialidad. La confianza se construye con transparencia, documentación y respeto por las personas detrás de los sistemas.</p>
+      <p>En términos de competencias, termino el curso con la capacidad de diseñar aplicaciones con controles desde la arquitectura, identificar y mitigar vulnerabilidades en código, APIs y bases de datos, analizar tráfico y configuraciones con herramientas profesionales, y documentar el trabajo de forma verificable. Son habilidades que puedo aplicar tanto en un entorno académico como en una organización real.</p>
+      <p>Considero que Ciberseguridad V cumple un papel articulador en la carrera: reúne lo aprendido sobre programación, redes y bases de datos bajo una misma responsabilidad. El portafolio que presento es la evidencia de ese proceso y, al mismo tiempo, un punto de partida. La tecnología cambia, las amenazas evolucionan y la formación no termina con el semestre; lo que queda es el criterio para seguir aprendiendo y la disciplina para aplicar buenas prácticas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-header reveal">
+      <p class="kicker">Reflexión personal</p>
+      <h2>Reflexiones finales</h2>
+    </div>
+    <div class="grid grid-2">
+      <div class="prose reveal">
+        <p>Este semestre me exigió más que aprender herramientas. Me obligó a ordenar el trabajo, a documentar lo que hacía y a asumir que un resultado sin evidencia es difícil de defender. Aprendí a leer la salida de una herramienta con criterio, a distinguir un hallazgo real de un falso positivo y a reconocer cuándo una corrección necesita una prueba adicional.</p>
+        <p>El trabajo en equipo fue central. Coordinar el backend con el diseño, el frontend y la documentación me mostró que la seguridad es responsabilidad compartida y que la comunicación clara evita muchos errores. También aprendí a pedir revisión y a aceptar observaciones sobre el propio código.</p>
+        <p>En lo personal, valoro la disciplina que me ha dado el gimnasio y la aplico al estudio: constancia, metas pequeñas y mejora continua. La ciberseguridad requiere esa misma mentalidad, porque no existe un estado de seguridad absoluta, sino un proceso permanente de revisión y ajuste.</p>
+      </div>
+      <div class="panel reveal">
+        <h3>Lo que me llevo</h3>
+        <ul>
+          <li>La seguridad se diseña desde el inicio y se verifica con evidencia.</li>
+          <li>El mínimo privilegio y Zero Trust son criterios prácticos, no eslóganes.</li>
+          <li>La parametrización y la validación previenen la mayoría de los ataques de inyección.</li>
+          <li>El análisis estático y dinámico se complementan; ninguno es suficiente por separado.</li>
+          <li>Documentar hallazgos y limitaciones es parte de la calidad profesional.</li>
+          <li>Toda práctica ofensiva debe realizarse con autorización y responsabilidad ética.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="wrap">
+    <div class="quote-banner reveal">
+      <p class="kicker">Cierre</p>
+      <h2>La seguridad no es un producto, es una forma de trabajar</h2>
+      <p>Termino el curso con herramientas, criterios y, sobre todo, con la convicción de que proteger la información exige rigor técnico y responsabilidad humana. Ese es el aprendizaje que me llevo de Ciberseguridad V.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div><h2>Portafolio completo</h2><p>Descarga el PDF con todos los enlaces, actividades y conclusiones.</p></div>
+      <a class="btn btn-navy" href="pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf" target="_blank" rel="noopener">Descargar PDF</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="curso.html">Descripción del curso</a>
+        <a href="estudiante.html">Presentación del estudiante</a>
+        <a href="actividades.html">Actividades y asignaciones</a>
+        <a href="material.html">Material didáctico</a>
+        <a href="conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

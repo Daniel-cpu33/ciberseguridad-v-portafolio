@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Análisis del caso TechShop Panamá: privilegios excesivos, segmentación de funciones, MFA para proveedores y aplicación de Zero Trust.">
+<title>Zero Trust y mínimo privilegio · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Laboratorio · Taller de caso</p>
+    <h1>Laboratorio: Zero Trust y mínimo privilegio</h1>
+    <p>Análisis del caso TechShop Panamá: privilegios excesivos, segmentación de funciones, MFA para proveedores y aplicación de Zero Trust.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Zero Trust y mínimo privilegio</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">A partir de un caso ficticio de comercio electrónico se identificaron privilegios excesivos y se propuso un modelo de acceso basado en funciones, verificación continua y separación de responsabilidades.</p>
+        <h2>El caso</h2>
+<p>TechShop Panamá necesitaba una aplicación web para clientes, vendedores, soporte, administradores y proveedores. La dirección pidió diseñarla bajo dos principios: mínimo privilegio y confianza cero. El diseño preliminar concentraba demasiado poder en pocas cuentas.</p><h2>Riesgos identificados</h2>
+<ul><li>Todos los administradores tenían acceso completo a la base de datos, incluidas tablas de clientes, pagos y facturación.</li><li>Los vendedores podían consultar información financiera de todos los clientes, sin segmentación por cartera.</li><li>Los proveedores utilizaban únicamente usuario y contraseña, sin un segundo factor ni verificación del dispositivo.</li></ul><h2>Propuesta de control</h2>
+<p>Se separaron los roles de DBA, administrador de seguridad y administrador funcional. Cada uno conserva solo los permisos necesarios para su tarea: estructura y respaldos, gestión de identidades y auditoría, o datos operativos. Los vendedores acceden únicamente a la información básica de sus pedidos y clientes asignados, y los proveedores incorporan MFA, tokens temporales y sesiones cortas.</p>
+<p>Bajo Zero Trust no se confía automáticamente en nada, ni siquiera dentro de la red: cada acceso se autentica, se autoriza y se registra. La separación de funciones impide que una sola persona solicite, apruebe y ejecute un cambio crítico.</p>
+        <h2>Aprendizajes</h2>
+        <ul><li>El mínimo privilegio se diseña por tarea y por dato, no por comodidad administrativa.</li><li>Zero Trust no es un producto: es una forma de verificar cada acceso de forma continua.</li><li>La auditoría y la revisión por pares (regla de cuatro ojos) reducen el impacto de una cuenta comprometida.</li><li>La autenticación multifactor es especialmente importante para usuarios externos y cuentas privilegiadas.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/laboratorio-zero-trust.png" alt="Primera página de Zero Trust y mínimo privilegio">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Laboratorio · Taller de caso</span></li>
+            <li><span class="k">Fecha</span><span class="v">8 de octubre de 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Anyurie Sánchez · Daniel Gómez</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">Zero Trust</span><span class="tag">Mínimo privilegio</span><span class="tag">RBAC</span><span class="tag">MFA</span><span class="tag">Auditoría</span></div>
+          <a class="btn btn-navy" href="../assets/docs/laboratorio-zero-trust.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/laboratorio-zero-trust.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <a class="btn btn-outline" href="laboratorio-2-servicios-web.html">← Laboratorio 2 — Servicios web</a><a class="btn btn-outline" href="inyecciones-sql.html">Inyecciones SQL →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

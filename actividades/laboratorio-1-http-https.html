@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Práctica de métodos HTTP con Postman, comparación entre HTTP y HTTPS, captura de tráfico con Wireshark e inspección de certificados TLS.">
+<title>Laboratorio 1 — HTTP/HTTPS · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Laboratorio</p>
+    <h1>Laboratorio 1: HTTP, HTTPS, Postman y Wireshark</h1>
+    <p>Práctica de métodos HTTP con Postman, comparación entre HTTP y HTTPS, captura de tráfico con Wireshark e inspección de certificados TLS.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Laboratorio 1 — HTTP/HTTPS</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">Este laboratorio permitió comprobar, con herramientas reales, qué ocurre cuando una aplicación se comunica con un servidor y por qué el cifrado de la capa de transporte es indispensable para proteger la información.</p>
+        <h2>Contexto y objetivos</h2>
+<p>HTTP es el protocolo que permite solicitar y transmitir información entre el navegador y el servidor. HTTPS incorpora TLS para cifrar esa comunicación y verificar la identidad del servidor.</p>
+<p>El objetivo fue utilizar Postman para construir solicitudes GET y POST, observar los códigos de respuesta, comparar HTTP con HTTPS y capturar el tráfico con Wireshark para evidenciar qué información queda expuesta en cada caso.</p><h2>Desarrollo de la práctica</h2>
+<p>Se realizaron solicitudes GET y POST contra el servicio de pruebas de Postman, enviando parámetros en la URL y cuerpos de distinto tipo. Luego se navegó por sitios HTTP y HTTPS mientras Wireshark capturaba el tráfico, y se inspeccionaron los certificados digitales presentados por los servidores seguros.</p>
+<ul><li>Solicitud GET a <code>postman-echo.com/get</code> y lectura de la respuesta <strong>200 OK</strong>.</li><li>Solicitud POST con parámetros y body para observar cómo viaja la información.</li><li>Comparación directa entre una URL HTTP y una HTTPS.</li><li>Captura de tráfico con Wireshark y filtro <code>http</code>.</li><li>Revisión del certificado, la autoridad emisora y la vigencia en una conexión HTTPS.</li></ul><h2>Hallazgos principales</h2>
+<p>La solicitud GET devolvió 200 OK, lo que confirma que el servidor procesó correctamente la petición. En HTTP, las rutas, los encabezados y parte del contenido pueden observarse directamente en Wireshark; en HTTPS el tráfico aparece cifrado. El certificado digital es el mecanismo que permite confiar en que el servidor es quien dice ser.</p>
+<p>La conclusión práctica es directa: transmitir credenciales o datos personales por HTTP equivale a exponerlos a cualquiera que pueda capturar la red, especialmente en redes públicas.</p>
+        <h2>Aprendizajes</h2>
+        <ul><li>La diferencia entre HTTP y HTTPS no es cosmética: cambia por completo la exposición de los datos.</li><li>Postman facilita reproducir y documentar solicitudes, lo que resulta útil para probar APIs de forma controlada.</li><li>Wireshark convierte un concepto teórico (texto plano) en una evidencia visible y verificable.</li><li>Los certificados y TLS son la base de la confianza en la web; su mala configuración abre la puerta a interceptación.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/laboratorio-1-http-https.png" alt="Primera página de Laboratorio 1 — HTTP/HTTPS">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Laboratorio</span></li>
+            <li><span class="k">Fecha</span><span class="v">3 de septiembre de 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Daniel Gómez · Isora González</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">HTTP</span><span class="tag">HTTPS</span><span class="tag">Postman</span><span class="tag">Wireshark</span><span class="tag">TLS</span></div>
+          <a class="btn btn-navy" href="../assets/docs/laboratorio-1-http-https.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/laboratorio-1-http-https.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <span></span><a class="btn btn-outline" href="laboratorio-2-servicios-web.html">Laboratorio 2 — Servicios web →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

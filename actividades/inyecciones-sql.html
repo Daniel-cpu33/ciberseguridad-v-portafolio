@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Síntesis de los tipos de inyección SQL y reproducción guiada en Altoro Mutual: error de sintaxis, tautología, comentario y escalamiento a administrador.">
+<title>Inyecciones SQL · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Tarea · Práctica de laboratorio</p>
+    <h1>Inyecciones SQL: síntesis y práctica en un entorno autorizado</h1>
+    <p>Síntesis de los tipos de inyección SQL y reproducción guiada en Altoro Mutual: error de sintaxis, tautología, comentario y escalamiento a administrador.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Inyecciones SQL</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">La actividad combinó la síntesis de los documentos de la sección de bases de datos con una práctica paso a paso sobre una aplicación deliberadamente vulnerable, utilizada únicamente con fines académicos y en un entorno autorizado.</p>
+        <h2>Fundamentos de SQL</h2>
+<p>SQL es el lenguaje con el que las aplicaciones consultan y modifican la base de datos. Sus comandos se agrupan en DML (SELECT, INSERT, UPDATE, DELETE), DDL (CREATE, ALTER, DROP), DCL (GRANT, REVOKE) y control de transacciones (COMMIT, ROLLBACK). La frontera entre dato y código es la clave: los valores van entre comillas simples y todo lo que queda fuera se interpreta como instrucción.</p>
+<p>La inyección SQL aparece cuando la aplicación concatena la entrada del usuario directamente en la consulta, sin parametrizar. El atacante cierra la cadena con una comilla y añade lógica propia.</p><h2>Práctica en Altoro Mutual</h2>
+<ul><li>Se probaron credenciales adivinadas (admin / password123) y el acceso fue denegado.</li><li>La carga <code>admin'</code> provocó un error de sintaxis, lo que confirmó la vulnerabilidad de tipo error-based.</li><li>La tautología <code>admin' OR '1'='1</code> permitió superar el control de acceso.</li><li>El comentario <code>admin'--</code> anuló la verificación de la contraseña.</li><li>Con la sesión de administrador se accedió al panel de edición de usuarios.</li><li>La carga <code>' OR 1=1 --</code> permitió entrar sin conocer el nombre de usuario.</li></ul><h2>Tipos y prevención</h2>
+<p>La síntesis cubrió inyección basada en errores, UNION-based, ciega (booleana y basada en tiempo), out-of-band, consultas apiladas y de segundo orden. Las consecuencias van desde la evasión de autenticación hasta el volcado o la destrucción de datos.</p>
+<p>La defensa no consiste en ocultar mensajes de error, sino en usar consultas parametrizadas y sentencias preparadas, validar con listas de permitidos, aplicar mínimo privilegio a la cuenta de la aplicación y mantener roles y perfiles bien configurados.</p>
+        <h2>Aprendizajes</h2>
+        <ul><li>Una sola comilla puede revelar que una aplicación es vulnerable; el error es una señal, no la causa.</li><li>La parametrización separa código y datos y elimina la raíz del problema.</li><li>Ocultar errores reduce información útil al atacante, pero no corrige la vulnerabilidad.</li><li>Toda prueba ofensiva debe hacerse en entornos propios o expresamente autorizados.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/inyecciones-sql.png" alt="Primera página de Inyecciones SQL">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Tarea · Práctica de laboratorio</span></li>
+            <li><span class="k">Fecha</span><span class="v">19 de noviembre de 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Daniel Gómez</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">SQL</span><span class="tag">SQLi</span><span class="tag">OWASP</span><span class="tag">Altoro Mutual</span><span class="tag">Prevención</span></div>
+          <a class="btn btn-navy" href="../assets/docs/inyecciones-sql.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/inyecciones-sql.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="wrap">
+    <div class="section-header reveal">
+      <p class="kicker">Evidencias</p>
+      <h2>Galería de la práctica</h2>
+      <p>Capturas seleccionadas del desarrollo de la actividad. Haz clic en una imagen para ampliarla.</p>
+    </div>
+    <div class="gallery">
+      <figure>
+  <img src="../assets/img/gallery/sqli-01-login.png" alt="Formulario de inicio de sesión de Altoro Mutual." loading="lazy" data-lightbox="../assets/img/gallery/sqli-01-login.png" data-caption="Formulario de inicio de sesión de Altoro Mutual.">
+  <figcaption>Formulario de inicio de sesión de Altoro Mutual.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/sqli-03-error.png" alt="Error de sintaxis provocado por la comilla simple." loading="lazy" data-lightbox="../assets/img/gallery/sqli-03-error.png" data-caption="Error de sintaxis provocado por la comilla simple.">
+  <figcaption>Error de sintaxis provocado por la comilla simple.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/sqli-04-or.png" alt="Carga tautológica corregida en el campo de usuario." loading="lazy" data-lightbox="../assets/img/gallery/sqli-04-or.png" data-caption="Carga tautológica corregida en el campo de usuario.">
+  <figcaption>Carga tautológica corregida en el campo de usuario.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/sqli-05-panel.png" alt="Acceso al panel de administración tras la inyección." loading="lazy" data-lightbox="../assets/img/gallery/sqli-05-panel.png" data-caption="Acceso al panel de administración tras la inyección.">
+  <figcaption>Acceso al panel de administración tras la inyección.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/sqli-06-usuario.png" alt="Acceso sin conocer el nombre de usuario mediante &#x27; OR 1=1 --." loading="lazy" data-lightbox="../assets/img/gallery/sqli-06-usuario.png" data-caption="Acceso sin conocer el nombre de usuario mediante &#x27; OR 1=1 --.">
+  <figcaption>Acceso sin conocer el nombre de usuario mediante &#x27; OR 1=1 --.</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <a class="btn btn-outline" href="laboratorio-zero-trust.html">← Zero Trust y mínimo privilegio</a><a class="btn btn-outline" href="sintesis-lenguajes-seguros.html">Lenguajes seguros →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

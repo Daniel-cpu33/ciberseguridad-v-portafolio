@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Auditoría del backend con npm audit, node --check y análisis por patrones; corrección de hallazgos y validación dinámica de la API.">
+<title>Análisis estático y dinámico · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Investigación · Auditoría de código</p>
+    <h1>Análisis estático y dinámico del código</h1>
+    <p>Auditoría del backend con npm audit, node --check y análisis por patrones; corrección de hallazgos y validación dinámica de la API.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Análisis estático y dinámico</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">El informe documenta una auditoría real sobre el backend de English Panamá: qué herramientas se usaron, qué hallazgos aparecieron, cómo se corrigieron y qué evidencia quedó de la mejora.</p>
+        <h2>Metodología</h2>
+<ul><li><strong>npm audit</strong> para revisar dependencias declaradas y transitivas contra la base de avisos de GitHub.</li><li><strong>node --check</strong> para validar la sintaxis de los 92 archivos JavaScript del servidor sin ejecutarlos.</li><li><strong>Análisis por patrones</strong> con ocho reglas: eval/new Function, innerHTML, SQL concatenado, secretos, entre otras.</li><li><strong>Pruebas dinámicas</strong> sobre la API con entradas válidas e inválidas para verificar el comportamiento en ejecución.</li></ul><h2>Hallazgos y correcciones</h2>
+<p>La línea base de npm audit reportó cuatro vulnerabilidades: una crítica (tar), dos altas (body-parser y @mapbox/node-pre-gyp) y una moderada (qs). El análisis por patrones recorrió 92 archivos y 10.637 líneas; en <code>src/</code> no hubo hallazgos y las 40 coincidencias restantes en scripts y pruebas se clasificaron como falsos positivos.</p>
+<p>Entre las correcciones se eliminó la fuga de <code>err.message</code> en el endpoint de salud, se añadieron PUT y HEAD a CORS y se reforzó la verificación TOTP para rechazar códigos reutilizados mediante un contador atómico. Después de los cambios, la suite volvió a ejecutarse y la API respondió correctamente a los casos válidos e inválidos.</p>
+        <h2>Aprendizajes</h2>
+        <ul><li>El análisis estático encuentra problemas que las pruebas funcionales no ven; el dinámico confirma el impacto real.</li><li>Las dependencias son parte de la superficie de ataque y deben auditarse y actualizarse.</li><li>Un falso positivo se documenta y se justifica; no se ignora sin análisis.</li><li>La evidencia antes/después demuestra que una corrección funcionó y no rompió el sistema.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/analisis-estatico-dinamico.png" alt="Primera página de Análisis estático y dinámico">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Investigación · Auditoría de código</span></li>
+            <li><span class="k">Fecha</span><span class="v">5 de noviembre de 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Daniel Gómez</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">Análisis estático</span><span class="tag">Análisis dinámico</span><span class="tag">npm audit</span><span class="tag">SAST</span><span class="tag">DAST</span></div>
+          <a class="btn btn-navy" href="../assets/docs/analisis-estatico-dinamico.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/analisis-estatico-dinamico.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <a class="btn btn-outline" href="proyecto-backend.html">← Backend del proyecto</a><a class="btn btn-outline" href="instructivo-servidor-web.html">Instructivo del servidor web →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

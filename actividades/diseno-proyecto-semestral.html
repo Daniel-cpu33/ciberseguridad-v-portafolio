@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Diseño top-down de una plataforma educativa para niños y docentes, con roles, matriz de permisos y controles de seguridad desde la concepción.">
+<title>Diseño del proyecto · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Proyecto · Diseño</p>
+    <h1>Diseño del Proyecto Semestral: English Panamá</h1>
+    <p>Diseño top-down de una plataforma educativa para niños y docentes, con roles, matriz de permisos y controles de seguridad desde la concepción.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Diseño del proyecto</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">English Panamá es una plataforma web con juegos para que estudiantes de primaria y premedia practiquen inglés fuera del aula, y para que los docentes vean el avance de sus grupos. Al tratar con menores de edad, la seguridad se diseñó desde el inicio.</p>
+        <h2>Método de diseño</h2>
+<p>El equipo aplicó la técnica Top-Down en cinco pasos: definir el objetivo, identificar usuarios y roles, establecer la arquitectura básica, aplicar modularidad mediante módulos funcionales y una matriz de roles-permisos, y definir la seguridad de cada acceso.</p>
+<p>El alcance de diez semanas incluyó tres áreas de contenido —Vocabulary, Grammar y Reading— con minijuegos, puntos de experiencia, niveles, reto diario, ranking por clase y panel docente. Listening, Writing, Speaking e insignias quedaron para fases posteriores.</p><h2>Roles y separación de funciones</h2>
+<p>La plataforma distingue estudiantes y docentes de ocho roles de gestión repartidos en siete departamentos. No existe un administrador con control total: cada rol lo ocupan tres personas con cuentas propias y quien solicita un cambio no lo aprueba. Infraestructura queda fuera de la aplicación web y opera como usuario técnico de los servidores.</p>
+<p>Los tokens de estudiantes y docentes duran dos horas y se firman con un secreto distinto al del personal, cuyos tokens duran veinte minutos. Esta separación limita el impacto de un token comprometido.</p><h2>Controles de seguridad</h2>
+<ul><li>Mínimo privilegio y Zero Trust en cada módulo y endpoint.</li><li>Separación de funciones y regla de cuatro ojos para cambios críticos.</li><li>MFA con códigos TOTP y bloqueo temporal tras tres intentos fallidos.</li><li>Sesiones cortas, cifrado de datos y prevención de inyección SQL y XSS.</li><li>Auditoría con cadena de hashes para detectar alteraciones en los registros.</li></ul>
+        <h2>Aprendizajes</h2>
+        <ul><li>La seguridad se diseña junto con la arquitectura; añadirla al final suele costar más y proteger menos.</li><li>Una matriz de roles, módulos y permisos hace visibles los excesos antes de escribir código.</li><li>La separación de funciones protege incluso cuando una cuenta es comprometida.</li><li>Trabajar con datos de menores exige minimización, control de acceso y trazabilidad.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/diseno-proyecto-semestral.png" alt="Primera página de Diseño del proyecto">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Proyecto · Diseño</span></li>
+            <li><span class="k">Fecha</span><span class="v">16 de octubre de 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Grupo Aire — 9 integrantes</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">Diseño seguro</span><span class="tag">Zero Trust</span><span class="tag">MFA</span><span class="tag">Arquitectura</span><span class="tag">English Panamá</span></div>
+          <a class="btn btn-navy" href="../assets/docs/diseno-proyecto-semestral.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/diseno-proyecto-semestral.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <a class="btn btn-outline" href="sintesis-lenguajes-seguros.html">← Lenguajes seguros</a><a class="btn btn-outline" href="propuesta-proyecto.html">Propuesta del proyecto →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

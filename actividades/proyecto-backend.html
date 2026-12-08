@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Implementación del backend en Node.js/Express y MySQL: usuarios, ocho roles, endpoints, JWT, MFA, bloqueo, auditoría y pruebas automatizadas.">
+<title>Backend del proyecto · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Proyecto · Implementación</p>
+    <h1>Proyecto Semestral: backend de English Panamá</h1>
+    <p>Implementación del backend en Node.js/Express y MySQL: usuarios, ocho roles, endpoints, JWT, MFA, bloqueo, auditoría y pruebas automatizadas.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Backend del proyecto</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">Mi aporte principal al proyecto fue el backend: la API REST, el modelo de usuarios y roles, los mecanismos de autenticación y los controles de seguridad verificables. El trabajo se desarrolló en la rama feat/backend-mvp y se integró mediante un pull request revisado.</p>
+        <h2>Qué se implementó</h2>
+<ul><li>Usuarios de plataforma (student y teacher) y personal de gestión en ocho roles distribuidos en siete departamentos.</li><li>Endpoints de autenticación, actividades, corrección en servidor, XP, niveles, ranking, reto diario y panel docente.</li><li>Tokens JWT separados para usuarios y personal, con duraciones distintas.</li><li>MFA con TOTP, bloqueo temporal tras intentos fallidos y sesiones cortas.</li><li>Consultas parametrizadas, validación de entradas, cabeceras de seguridad y prevención de XSS.</li><li>Registro de auditoría y pruebas automatizadas de los flujos críticos.</li></ul><h2>Verificación y cierre</h2>
+<p>En la fase de cierre se auditó el código existente, se corrigieron defectos y se validó el comportamiento contra una instancia local de MySQL 8. Se revisaron dependencias con npm audit, se ejecutó la suite de pruebas y se documentaron las limitaciones y el trabajo pendiente.</p>
+<p>El resultado es un backend funcional y trazable, con controles alineados al diseño de seguridad y con evidencia de las pruebas realizadas. El repositorio y el pull request quedaron disponibles para revisión del equipo y del profesor.</p>
+        <h2>Aprendizajes</h2>
+        <ul><li>La seguridad del backend se demuestra con pruebas y evidencia, no solo con intenciones de diseño.</li><li>Separar secretos y duraciones de token reduce el impacto de una credencial comprometida.</li><li>La corrección en el servidor evita que el cliente manipule puntajes o respuestas.</li><li>Documentar limitaciones y trabajo pendiente es parte de una entrega profesional.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/proyecto-backend.png" alt="Primera página de Backend del proyecto">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Proyecto · Implementación</span></li>
+            <li><span class="k">Fecha</span><span class="v">18 de octubre de 2026 · cierre 5 de noviembre de 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Daniel Gómez (backend) · Grupo Aire</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">MFA</span><span class="tag">API REST</span></div>
+          <a class="btn btn-navy" href="../assets/docs/proyecto-backend.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/proyecto-backend.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="wrap">
+    <div class="section-header reveal">
+      <p class="kicker">Evidencias</p>
+      <h2>Galería de la práctica</h2>
+      <p>Capturas seleccionadas del desarrollo de la actividad. Haz clic en una imagen para ampliarla.</p>
+    </div>
+    <div class="gallery">
+      <figure>
+  <img src="../assets/img/gallery/proyecto-01-portada.png" alt="Portada del informe de backend." loading="lazy" data-lightbox="../assets/img/gallery/proyecto-01-portada.png" data-caption="Portada del informe de backend.">
+  <figcaption>Portada del informe de backend.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/proyecto-03-api.png" alt="Endpoints de la API en funcionamiento." loading="lazy" data-lightbox="../assets/img/gallery/proyecto-03-api.png" data-caption="Endpoints de la API en funcionamiento.">
+  <figcaption>Endpoints de la API en funcionamiento.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/proyecto-05-docente.png" alt="Panel docente con progreso de estudiantes." loading="lazy" data-lightbox="../assets/img/gallery/proyecto-05-docente.png" data-caption="Panel docente con progreso de estudiantes.">
+  <figcaption>Panel docente con progreso de estudiantes.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/proyecto-06-seguridad.png" alt="Controles de seguridad implementados." loading="lazy" data-lightbox="../assets/img/gallery/proyecto-06-seguridad.png" data-caption="Controles de seguridad implementados.">
+  <figcaption>Controles de seguridad implementados.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/proyecto-07-roles.png" alt="Roles y accesos del personal de gestión." loading="lazy" data-lightbox="../assets/img/gallery/proyecto-07-roles.png" data-caption="Roles y accesos del personal de gestión.">
+  <figcaption>Roles y accesos del personal de gestión.</figcaption>
+</figure>
+<figure>
+  <img src="../assets/img/gallery/proyecto-11-permisos.png" alt="Gestión de permisos por rol." loading="lazy" data-lightbox="../assets/img/gallery/proyecto-11-permisos.png" data-caption="Gestión de permisos por rol.">
+  <figcaption>Gestión de permisos por rol.</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <a class="btn btn-outline" href="diagrama-proyecto.html">← Diagrama del proyecto</a><a class="btn btn-outline" href="analisis-estatico-dinamico.html">Análisis estático y dinámico →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

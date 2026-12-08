@@ -1,0 +1,6 @@
+_build/
+_preview/
+*.pyc
+__pycache__/
+Thumbs.db
+desktop.ini

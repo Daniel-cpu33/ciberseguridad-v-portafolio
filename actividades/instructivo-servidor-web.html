@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Guía paso a paso para montar dos máquinas virtuales Ubuntu Server con Apache, PHP y MariaDB, conectadas por una red interna.">
+<title>Instructivo del servidor web · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Proyecto · Documentación técnica</p>
+    <h1>Instructivo: instalación y configuración del servidor web</h1>
+    <p>Guía paso a paso para montar dos máquinas virtuales Ubuntu Server con Apache, PHP y MariaDB, conectadas por una red interna.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Instructivo del servidor web</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">El instructivo documenta cómo construir el entorno de despliegue del proyecto desde cero, de modo que otro equipo pueda reproducirlo sin depender de conocimiento tácito.</p>
+        <h2>Arquitectura del entorno</h2>
+<p>Se utilizaron dos máquinas virtuales en VirtualBox: un servidor aplicativo (Ubuntu-Lab) con Apache y PHP, y un servidor de base de datos (Ubuntu-NEW) con MariaDB. Ambas ejecutan Ubuntu Server de 64 bits y se comunican por una red interna privada; el servidor aplicativo además tiene un adaptador NAT para acceso a Internet.</p><h2>Pasos documentados</h2>
+<ul><li>Creación y configuración de las máquinas virtuales: memoria, procesadores, disco y adaptadores de red.</li><li>Instalación de Apache y PHP en el servidor aplicativo.</li><li>Instalación y configuración de MariaDB en el servidor de base de datos.</li><li>Creación de la base de datos, el usuario de la aplicación y los permisos mínimos necesarios.</li><li>Despliegue de la aplicación web y prueba de conectividad entre ambos servidores.</li><li>Verificación del funcionamiento y solución de problemas comunes.</li></ul><h2>Criterio de seguridad</h2>
+<p>La separación entre el servidor aplicativo y el de base de datos reduce la superficie de ataque y permite aplicar permisos específicos a la cuenta de la aplicación. El instructivo evita el uso de credenciales administrativas en la web y documenta cada paso para que la configuración sea auditable y repetible.</p>
+        <h2>Aprendizajes</h2>
+        <ul><li>Un despliegue reproducible es parte de la seguridad: reduce errores y facilita auditorías.</li><li>Separar aplicación y base de datos limita el impacto de una intrusión.</li><li>Documentar credenciales, permisos y puertos evita configuraciones inseguras por improvisación.</li><li>La verificación al final del montaje es tan importante como la instalación.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/instructivo-servidor-web.png" alt="Primera página de Instructivo del servidor web">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Proyecto · Documentación técnica</span></li>
+            <li><span class="k">Fecha</span><span class="v">II Semestre 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Grupo Aire — 9 integrantes</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">Ubuntu Server</span><span class="tag">Apache</span><span class="tag">PHP</span><span class="tag">MariaDB</span><span class="tag">VirtualBox</span></div>
+          <a class="btn btn-navy" href="../assets/docs/instructivo-servidor-web.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/instructivo-servidor-web.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <a class="btn btn-outline" href="analisis-estatico-dinamico.html">← Análisis estático y dinámico</a><span></span>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

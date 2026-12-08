@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Identificación de servicios web con Nmap, enumeración de cifrados TLS, captura de tráfico HTTP/HTTPS y revisión de configuraciones con OWASP ZAP.">
+<title>Laboratorio 2 — Servicios web · Portafolio Ciberseguridad V</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/brand/favicon.svg">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Inicio del portafolio">
+      <span class="brand-mark">UTP</span>
+      <span class="brand-text"><strong>Portafolio Digital</strong><small>Ciberseguridad V</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portada</a>
+        <a href="../curso.html">Curso</a>
+        <a href="../estudiante.html">Estudiante</a>
+        <a href="../actividades.html" aria-current="page">Actividades</a>
+        <a href="../material.html">Material</a>
+        <a href="../conclusiones.html">Conclusiones</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Laboratorio</p>
+    <h1>Laboratorio 2: Servicios web con Nmap, TLS, Wireshark y OWASP ZAP</h1>
+    <p>Identificación de servicios web con Nmap, enumeración de cifrados TLS, captura de tráfico HTTP/HTTPS y revisión de configuraciones con OWASP ZAP.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Laboratorio 2 — Servicios web</p>
+    <div class="detail-layout">
+      <div class="prose">
+        <p class="lead">El laboratorio reunió cuatro herramientas complementarias para observar un servicio web desde fuera: qué puertos expone, qué versiones de TLS acepta, qué información viaja sin cifrar y qué cabeceras de seguridad faltan.</p>
+        <h2>Contexto y objetivos</h2>
+<p>Antes de proteger un servicio hay que conocerlo. El reconocimiento permite identificar puertos, versiones y configuraciones; el análisis de tráfico muestra qué se transmite; y el escaneo de cabeceras revela controles ausentes.</p><h2>Desarrollo de la práctica</h2>
+<p>Se trabajó sobre objetivos autorizados y sitios de práctica. Cada herramienta aportó una capa distinta de evidencia.</p>
+<ul><li>Nmap con <code>-sV</code> para detectar puertos abiertos, servicios y versiones.</li><li>Script <code>ssl-enum-ciphers</code> para enumerar versiones de TLS y conjuntos de cifrado.</li><li>Wireshark para comparar una captura HTTP con una HTTPS.</li><li>OWASP ZAP para revisar encabezados y configuraciones de seguridad del servicio web.</li></ul><h2>Hallazgos principales</h2>
+<p>El escaneo identificó los puertos 22 (SSH), 80 (HTTP), 9929 (Nping Echo) y 31337 (tcpwrapped), con Apache HTTP Server 2.4.7 sobre Ubuntu en el puerto 80. La enumeración TLS mostró soporte para TLS 1.2 y TLS 1.3, sin versiones obsoletas como TLS 1.0.</p>
+<p>La captura de tráfico confirmó que en HTTP se observan las rutas solicitadas y parte del contenido, mientras que en HTTPS la información sensible no queda legible. OWASP ZAP permitió identificar cabeceras de seguridad que conviene reforzar, como las políticas de contenido y las protecciones del navegador.</p>
+<p>El ejercicio demuestra que la superficie de exposición se descubre combinando reconocimiento, análisis de protocolos y revisión de configuración; ninguna herramienta por sí sola cuenta la historia completa.</p>
+        <h2>Aprendizajes</h2>
+        <ul><li>El reconocimiento es la primera fase de cualquier evaluación de seguridad y también la primera que debe monitorearse desde el lado defensivo.</li><li>TLS 1.2 y 1.3 son aceptables; permitir TLS 1.0 o cifrados débiles introduce riesgos innecesarios.</li><li>Las cabeceras de seguridad son controles de bajo costo y alto impacto frente a XSS, clickjacking y fuga de información.</li><li>La evidencia capturada con herramientas se interpreta mejor cuando se relaciona con el riesgo real del negocio.</li></ul>
+      </div>
+
+      <aside class="sidebar">
+        <div class="doc-preview">
+          <img src="../assets/img/thumbs/laboratorio-2-servicios-web.png" alt="Primera página de Laboratorio 2 — Servicios web">
+          <div class="bar">
+            <span>Documento original</span>
+            <span>PDF</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Datos de la entrega</h3>
+          <ul class="info-list">
+            <li><span class="k">Tipo</span><span class="v">Laboratorio</span></li>
+            <li><span class="k">Fecha</span><span class="v">II Semestre 2026</span></li>
+            <li><span class="k">Autor(es)</span><span class="v">Daniel Gómez</span></li>
+            <li><span class="k">Curso</span><span class="v">Ciberseguridad V</span></li>
+            <li><span class="k">Formato</span><span class="v">PDF</span></li>
+          </ul>
+          <div class="tag-list" style="margin:1rem 0 1.2rem"><span class="tag">Nmap</span><span class="tag">TLS</span><span class="tag">Wireshark</span><span class="tag">OWASP ZAP</span><span class="tag">Reconocimiento</span></div>
+          <a class="btn btn-navy" href="../assets/docs/laboratorio-2-servicios-web.pdf" target="_blank" rel="noopener">Abrir documento PDF</a>
+          <a class="btn btn-outline" style="margin-top:.6rem" href="../assets/docs/laboratorio-2-servicios-web.pdf" download>Descargar PDF</a>
+        </div>
+        <div class="panel">
+          <h3>Navegación</h3>
+          <a class="small" href="../actividades.html">← Volver a todas las actividades</a><br>
+          <a class="small" href="../conclusiones.html">Ir a las conclusiones →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<section class="section tight">
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+    <a class="btn btn-outline" href="laboratorio-1-http-https.html">← Laboratorio 1 — HTTP/HTTPS</a><a class="btn btn-outline" href="laboratorio-zero-trust.html">Zero Trust y mínimo privilegio →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">UTP</span>
+          <div class="brand-text"><strong style="color:#fff">Portafolio Digital</strong><small>Ciberseguridad V</small></div>
+        </div>
+        <p>Universidad Tecnológica de Panamá</p>
+        <p>Facultad de Ingeniería de Sistemas Computacionales</p>
+        <p>II Semestre 2026 · Grupo 1S3232</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <a href="../curso.html">Descripción del curso</a>
+        <a href="../estudiante.html">Presentación del estudiante</a>
+        <a href="../actividades.html">Actividades y asignaciones</a>
+        <a href="../material.html">Material didáctico</a>
+        <a href="../conclusiones.html">Conclusiones del curso</a>
+      </div>
+      <div>
+        <h3>Documento</h3>
+        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
+        <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
+        <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Daniel Gómez · Cédula 8-1028-1222</span>
+      <span>Profesor: Joel Bonilla · Ciberseguridad V</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
