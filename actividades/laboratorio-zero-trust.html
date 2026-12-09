@@ -43,14 +43,13 @@
     <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Zero Trust y mínimo privilegio</p>
     <div class="detail-layout">
       <div class="prose">
-        <p class="lead">A partir de un caso ficticio de comercio electrónico se identificaron privilegios excesivos y se propuso un modelo de acceso basado en funciones, verificación continua y separación de responsabilidades.</p>
+        <p class="lead">Con un caso inventado de una tienda en línea busqué privilegios de más y propuse cómo repartir los accesos por función, con verificación continua y separación de responsabilidades.</p>
         <h2>El caso</h2>
-<p>TechShop Panamá necesitaba una aplicación web para clientes, vendedores, soporte, administradores y proveedores. La dirección pidió diseñarla bajo dos principios: mínimo privilegio y confianza cero. El diseño preliminar concentraba demasiado poder en pocas cuentas.</p><h2>Riesgos identificados</h2>
+<p>TechShop Panamá necesitaba una aplicación web para clientes, vendedores, soporte, administradores y proveedores. La gerencia pidió diseñarla con mínimo privilegio y confianza cero. En el diseño inicial había demasiado poder concentrado en pocas cuentas.</p><h2>Riesgos identificados</h2>
 <ul><li>Todos los administradores tenían acceso completo a la base de datos, incluidas tablas de clientes, pagos y facturación.</li><li>Los vendedores podían consultar información financiera de todos los clientes, sin segmentación por cartera.</li><li>Los proveedores utilizaban únicamente usuario y contraseña, sin un segundo factor ni verificación del dispositivo.</li></ul><h2>Propuesta de control</h2>
 <p>Se separaron los roles de DBA, administrador de seguridad y administrador funcional. Cada uno conserva solo los permisos necesarios para su tarea: estructura y respaldos, gestión de identidades y auditoría, o datos operativos. Los vendedores acceden únicamente a la información básica de sus pedidos y clientes asignados, y los proveedores incorporan MFA, tokens temporales y sesiones cortas.</p>
-<p>Bajo Zero Trust no se confía automáticamente en nada, ni siquiera dentro de la red: cada acceso se autentica, se autoriza y se registra. La separación de funciones impide que una sola persona solicite, apruebe y ejecute un cambio crítico.</p>
         <h2>Aprendizajes</h2>
-        <ul><li>El mínimo privilegio se diseña por tarea y por dato, no por comodidad administrativa.</li><li>Zero Trust no es un producto: es una forma de verificar cada acceso de forma continua.</li><li>La auditoría y la revisión por pares (regla de cuatro ojos) reducen el impacto de una cuenta comprometida.</li><li>La autenticación multifactor es especialmente importante para usuarios externos y cuentas privilegiadas.</li></ul>
+        <ul><li>El mínimo privilegio se define por tarea y por dato, no por comodidad.</li><li>Zero Trust no se compra: es una forma de revisar cada acceso todo el tiempo.</li></ul>
       </div>
 
       <aside class="sidebar">
@@ -114,7 +113,6 @@
       </div>
       <div>
         <h3>Documento</h3>
-        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
         <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
         <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
       </div>

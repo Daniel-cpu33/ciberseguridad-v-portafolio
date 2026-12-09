@@ -43,15 +43,13 @@
     <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Inyecciones SQL</p>
     <div class="detail-layout">
       <div class="prose">
-        <p class="lead">La actividad combinó la síntesis de los documentos de la sección de bases de datos con una práctica paso a paso sobre una aplicación deliberadamente vulnerable, utilizada únicamente con fines académicos y en un entorno autorizado.</p>
+        <p class="lead">Junté la síntesis de los documentos de bases de datos con una práctica paso a paso en Altoro Mutual, una aplicación hecha para ser vulnerable. Todo se hizo con fines académicos y en un entorno autorizado.</p>
         <h2>Fundamentos de SQL</h2>
-<p>SQL es el lenguaje con el que las aplicaciones consultan y modifican la base de datos. Sus comandos se agrupan en DML (SELECT, INSERT, UPDATE, DELETE), DDL (CREATE, ALTER, DROP), DCL (GRANT, REVOKE) y control de transacciones (COMMIT, ROLLBACK). La frontera entre dato y código es la clave: los valores van entre comillas simples y todo lo que queda fuera se interpreta como instrucción.</p>
-<p>La inyección SQL aparece cuando la aplicación concatena la entrada del usuario directamente en la consulta, sin parametrizar. El atacante cierra la cadena con una comilla y añade lógica propia.</p><h2>Práctica en Altoro Mutual</h2>
+<p>SQL es el lenguaje con el que las aplicaciones consultan y modifican la base de datos. Sus comandos se agrupan en DML (SELECT, INSERT, UPDATE, DELETE), DDL (CREATE, ALTER, DROP), DCL (GRANT, REVOKE) y control de transacciones (COMMIT, ROLLBACK). La frontera entre dato y código es la clave: los valores van entre comillas simples y todo lo que queda fuera se interpreta como instrucción.</p><h2>Práctica en Altoro Mutual</h2>
 <ul><li>Se probaron credenciales adivinadas (admin / password123) y el acceso fue denegado.</li><li>La carga <code>admin'</code> provocó un error de sintaxis, lo que confirmó la vulnerabilidad de tipo error-based.</li><li>La tautología <code>admin' OR '1'='1</code> permitió superar el control de acceso.</li><li>El comentario <code>admin'--</code> anuló la verificación de la contraseña.</li><li>Con la sesión de administrador se accedió al panel de edición de usuarios.</li><li>La carga <code>' OR 1=1 --</code> permitió entrar sin conocer el nombre de usuario.</li></ul><h2>Tipos y prevención</h2>
 <p>La síntesis cubrió inyección basada en errores, UNION-based, ciega (booleana y basada en tiempo), out-of-band, consultas apiladas y de segundo orden. Las consecuencias van desde la evasión de autenticación hasta el volcado o la destrucción de datos.</p>
-<p>La defensa no consiste en ocultar mensajes de error, sino en usar consultas parametrizadas y sentencias preparadas, validar con listas de permitidos, aplicar mínimo privilegio a la cuenta de la aplicación y mantener roles y perfiles bien configurados.</p>
         <h2>Aprendizajes</h2>
-        <ul><li>Una sola comilla puede revelar que una aplicación es vulnerable; el error es una señal, no la causa.</li><li>La parametrización separa código y datos y elimina la raíz del problema.</li><li>Ocultar errores reduce información útil al atacante, pero no corrige la vulnerabilidad.</li><li>Toda prueba ofensiva debe hacerse en entornos propios o expresamente autorizados.</li></ul>
+        <ul><li>Una comilla mal puesta ya delata que la aplicación es vulnerable; el error es la señal, no el problema.</li><li>Parametrizar separa el código de los datos y ataca la causa.</li></ul>
       </div>
 
       <aside class="sidebar">
@@ -146,7 +144,6 @@
       </div>
       <div>
         <h3>Documento</h3>
-        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
         <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
         <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
       </div>

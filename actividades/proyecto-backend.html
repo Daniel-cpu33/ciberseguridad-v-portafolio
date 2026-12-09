@@ -43,13 +43,12 @@
     <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Backend del proyecto</p>
     <div class="detail-layout">
       <div class="prose">
-        <p class="lead">Mi aporte principal al proyecto fue el backend: la API REST, el modelo de usuarios y roles, los mecanismos de autenticación y los controles de seguridad verificables. El trabajo se desarrolló en la rama feat/backend-mvp y se integró mediante un pull request revisado.</p>
+        <p class="lead">Mi parte principal en el proyecto fue el backend: la API REST, el modelo de usuarios y roles, la autenticación y los controles que se pudieran comprobar. Trabajé en la rama feat/backend-mvp y lo integré con un pull request revisado.</p>
         <h2>Qué se implementó</h2>
 <ul><li>Usuarios de plataforma (student y teacher) y personal de gestión en ocho roles distribuidos en siete departamentos.</li><li>Endpoints de autenticación, actividades, corrección en servidor, XP, niveles, ranking, reto diario y panel docente.</li><li>Tokens JWT separados para usuarios y personal, con duraciones distintas.</li><li>MFA con TOTP, bloqueo temporal tras intentos fallidos y sesiones cortas.</li><li>Consultas parametrizadas, validación de entradas, cabeceras de seguridad y prevención de XSS.</li><li>Registro de auditoría y pruebas automatizadas de los flujos críticos.</li></ul><h2>Verificación y cierre</h2>
-<p>En la fase de cierre se auditó el código existente, se corrigieron defectos y se validó el comportamiento contra una instancia local de MySQL 8. Se revisaron dependencias con npm audit, se ejecutó la suite de pruebas y se documentaron las limitaciones y el trabajo pendiente.</p>
-<p>El resultado es un backend funcional y trazable, con controles alineados al diseño de seguridad y con evidencia de las pruebas realizadas. El repositorio y el pull request quedaron disponibles para revisión del equipo y del profesor.</p>
+<p>En el cierre revisé el código que ya existía, corregí defectos y probé el comportamiento contra una instancia local de MySQL 8. Revisé dependencias con npm audit, corrí la suite de pruebas y anoté las limitaciones y lo que quedaba pendiente.</p>
         <h2>Aprendizajes</h2>
-        <ul><li>La seguridad del backend se demuestra con pruebas y evidencia, no solo con intenciones de diseño.</li><li>Separar secretos y duraciones de token reduce el impacto de una credencial comprometida.</li><li>La corrección en el servidor evita que el cliente manipule puntajes o respuestas.</li><li>Documentar limitaciones y trabajo pendiente es parte de una entrega profesional.</li></ul>
+        <ul><li>La seguridad del backend se demuestra con pruebas; el diseño solo no basta.</li><li>Separar secretos y tiempos de expiración hace que un token robado sirva menos.</li></ul>
       </div>
 
       <aside class="sidebar">
@@ -148,7 +147,6 @@
       </div>
       <div>
         <h3>Documento</h3>
-        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
         <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
         <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
       </div>

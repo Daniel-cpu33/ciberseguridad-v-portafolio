@@ -43,15 +43,13 @@
     <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Diseño del proyecto</p>
     <div class="detail-layout">
       <div class="prose">
-        <p class="lead">English Panamá es una plataforma web con juegos para que estudiantes de primaria y premedia practiquen inglés fuera del aula, y para que los docentes vean el avance de sus grupos. Al tratar con menores de edad, la seguridad se diseñó desde el inicio.</p>
+        <p class="lead">English Panamá es una plataforma con juegos para que estudiantes de primaria y premedia practiquen inglés fuera de clase, y para que los docentes vean el avance de sus grupos. Como hay menores de edad involucrados, la seguridad se pensó desde el diseño.</p>
         <h2>Método de diseño</h2>
-<p>El equipo aplicó la técnica Top-Down en cinco pasos: definir el objetivo, identificar usuarios y roles, establecer la arquitectura básica, aplicar modularidad mediante módulos funcionales y una matriz de roles-permisos, y definir la seguridad de cada acceso.</p>
-<p>El alcance de diez semanas incluyó tres áreas de contenido —Vocabulary, Grammar y Reading— con minijuegos, puntos de experiencia, niveles, reto diario, ranking por clase y panel docente. Listening, Writing, Speaking e insignias quedaron para fases posteriores.</p><h2>Roles y separación de funciones</h2>
-<p>La plataforma distingue estudiantes y docentes de ocho roles de gestión repartidos en siete departamentos. No existe un administrador con control total: cada rol lo ocupan tres personas con cuentas propias y quien solicita un cambio no lo aprueba. Infraestructura queda fuera de la aplicación web y opera como usuario técnico de los servidores.</p>
-<p>Los tokens de estudiantes y docentes duran dos horas y se firman con un secreto distinto al del personal, cuyos tokens duran veinte minutos. Esta separación limita el impacto de un token comprometido.</p><h2>Controles de seguridad</h2>
+<p>El equipo aplicó la técnica Top-Down en cinco pasos: definir el objetivo, identificar usuarios y roles, establecer la arquitectura básica, aplicar modularidad mediante módulos funcionales y una matriz de roles-permisos, y definir la seguridad de cada acceso.</p><h2>Roles y separación de funciones</h2>
+<p>La plataforma distingue estudiantes y docentes de ocho roles de gestión repartidos en siete departamentos. No existe un administrador con control total: cada rol lo ocupan tres personas con cuentas propias y quien solicita un cambio no lo aprueba. Infraestructura queda fuera de la aplicación web y opera como usuario técnico de los servidores.</p><h2>Controles de seguridad</h2>
 <ul><li>Mínimo privilegio y Zero Trust en cada módulo y endpoint.</li><li>Separación de funciones y regla de cuatro ojos para cambios críticos.</li><li>MFA con códigos TOTP y bloqueo temporal tras tres intentos fallidos.</li><li>Sesiones cortas, cifrado de datos y prevención de inyección SQL y XSS.</li><li>Auditoría con cadena de hashes para detectar alteraciones en los registros.</li></ul>
         <h2>Aprendizajes</h2>
-        <ul><li>La seguridad se diseña junto con la arquitectura; añadirla al final suele costar más y proteger menos.</li><li>Una matriz de roles, módulos y permisos hace visibles los excesos antes de escribir código.</li><li>La separación de funciones protege incluso cuando una cuenta es comprometida.</li><li>Trabajar con datos de menores exige minimización, control de acceso y trazabilidad.</li></ul>
+        <ul><li>La seguridad conviene pensarla con la arquitectura; ponerla al final sale más caro y protege menos.</li><li>Una matriz de roles, módulos y permisos deja ver los excesos antes de escribir código.</li></ul>
       </div>
 
       <aside class="sidebar">
@@ -115,7 +113,6 @@
       </div>
       <div>
         <h3>Documento</h3>
-        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
         <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
         <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
       </div>

@@ -43,16 +43,14 @@
     <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Laboratorio 1 — HTTP/HTTPS</p>
     <div class="detail-layout">
       <div class="prose">
-        <p class="lead">Este laboratorio permitió comprobar, con herramientas reales, qué ocurre cuando una aplicación se comunica con un servidor y por qué el cifrado de la capa de transporte es indispensable para proteger la información.</p>
+        <p class="lead">En este laboratorio usé Postman para hacer solicitudes y Wireshark para ver qué pasa en la red cuando el sitio es HTTP y cuando es HTTPS. La idea era comprobar con mis propios ojos por qué el cifrado importa.</p>
         <h2>Contexto y objetivos</h2>
-<p>HTTP es el protocolo que permite solicitar y transmitir información entre el navegador y el servidor. HTTPS incorpora TLS para cifrar esa comunicación y verificar la identidad del servidor.</p>
-<p>El objetivo fue utilizar Postman para construir solicitudes GET y POST, observar los códigos de respuesta, comparar HTTP con HTTPS y capturar el tráfico con Wireshark para evidenciar qué información queda expuesta en cada caso.</p><h2>Desarrollo de la práctica</h2>
-<p>Se realizaron solicitudes GET y POST contra el servicio de pruebas de Postman, enviando parámetros en la URL y cuerpos de distinto tipo. Luego se navegó por sitios HTTP y HTTPS mientras Wireshark capturaba el tráfico, y se inspeccionaron los certificados digitales presentados por los servidores seguros.</p>
+<p>HTTP es el protocolo con el que el navegador pide y recibe información del servidor. HTTPS le agrega TLS para cifrar la comunicación y comprobar que el servidor es quien dice ser.</p><h2>Desarrollo de la práctica</h2>
+<p>Hice solicitudes GET y POST contra el servicio de pruebas de Postman, con parámetros en la URL y cuerpos de distinto tipo. Mientras navegaba por sitios HTTP y HTTPS, Wireshark capturaba el tráfico. Al final revisé los certificados de los sitios seguros.</p>
 <ul><li>Solicitud GET a <code>postman-echo.com/get</code> y lectura de la respuesta <strong>200 OK</strong>.</li><li>Solicitud POST con parámetros y body para observar cómo viaja la información.</li><li>Comparación directa entre una URL HTTP y una HTTPS.</li><li>Captura de tráfico con Wireshark y filtro <code>http</code>.</li><li>Revisión del certificado, la autoridad emisora y la vigencia en una conexión HTTPS.</li></ul><h2>Hallazgos principales</h2>
-<p>La solicitud GET devolvió 200 OK, lo que confirma que el servidor procesó correctamente la petición. En HTTP, las rutas, los encabezados y parte del contenido pueden observarse directamente en Wireshark; en HTTPS el tráfico aparece cifrado. El certificado digital es el mecanismo que permite confiar en que el servidor es quien dice ser.</p>
-<p>La conclusión práctica es directa: transmitir credenciales o datos personales por HTTP equivale a exponerlos a cualquiera que pueda capturar la red, especialmente en redes públicas.</p>
+<p>La solicitud GET devolvió 200 OK, así que el servidor estaba procesando bien la petición. En HTTP se veían las rutas, los encabezados y parte del contenido en Wireshark; en HTTPS todo aparecía cifrado. El certificado es lo que permite confiar en que el servidor es el correcto.</p>
         <h2>Aprendizajes</h2>
-        <ul><li>La diferencia entre HTTP y HTTPS no es cosmética: cambia por completo la exposición de los datos.</li><li>Postman facilita reproducir y documentar solicitudes, lo que resulta útil para probar APIs de forma controlada.</li><li>Wireshark convierte un concepto teórico (texto plano) en una evidencia visible y verificable.</li><li>Los certificados y TLS son la base de la confianza en la web; su mala configuración abre la puerta a interceptación.</li></ul>
+        <ul><li>La diferencia entre HTTP y HTTPS se nota de inmediato al ver el tráfico: en uno se lee todo y en el otro no.</li><li>Postman me sirvió para repetir y documentar solicitudes sin escribir código.</li></ul>
       </div>
 
       <aside class="sidebar">
@@ -116,7 +114,6 @@
       </div>
       <div>
         <h3>Documento</h3>
-        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
         <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
         <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
       </div>

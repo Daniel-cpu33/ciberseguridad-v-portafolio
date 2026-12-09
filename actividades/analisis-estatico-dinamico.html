@@ -43,13 +43,12 @@
     <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Análisis estático y dinámico</p>
     <div class="detail-layout">
       <div class="prose">
-        <p class="lead">El informe documenta una auditoría real sobre el backend de English Panamá: qué herramientas se usaron, qué hallazgos aparecieron, cómo se corrigieron y qué evidencia quedó de la mejora.</p>
+        <p class="lead">Este informe es de una auditoría real al backend de English Panamá: qué herramientas usé, qué encontré, cómo lo corregí y qué evidencia quedó.</p>
         <h2>Metodología</h2>
 <ul><li><strong>npm audit</strong> para revisar dependencias declaradas y transitivas contra la base de avisos de GitHub.</li><li><strong>node --check</strong> para validar la sintaxis de los 92 archivos JavaScript del servidor sin ejecutarlos.</li><li><strong>Análisis por patrones</strong> con ocho reglas: eval/new Function, innerHTML, SQL concatenado, secretos, entre otras.</li><li><strong>Pruebas dinámicas</strong> sobre la API con entradas válidas e inválidas para verificar el comportamiento en ejecución.</li></ul><h2>Hallazgos y correcciones</h2>
 <p>La línea base de npm audit reportó cuatro vulnerabilidades: una crítica (tar), dos altas (body-parser y @mapbox/node-pre-gyp) y una moderada (qs). El análisis por patrones recorrió 92 archivos y 10.637 líneas; en <code>src/</code> no hubo hallazgos y las 40 coincidencias restantes en scripts y pruebas se clasificaron como falsos positivos.</p>
-<p>Entre las correcciones se eliminó la fuga de <code>err.message</code> en el endpoint de salud, se añadieron PUT y HEAD a CORS y se reforzó la verificación TOTP para rechazar códigos reutilizados mediante un contador atómico. Después de los cambios, la suite volvió a ejecutarse y la API respondió correctamente a los casos válidos e inválidos.</p>
         <h2>Aprendizajes</h2>
-        <ul><li>El análisis estático encuentra problemas que las pruebas funcionales no ven; el dinámico confirma el impacto real.</li><li>Las dependencias son parte de la superficie de ataque y deben auditarse y actualizarse.</li><li>Un falso positivo se documenta y se justifica; no se ignora sin análisis.</li><li>La evidencia antes/después demuestra que una corrección funcionó y no rompió el sistema.</li></ul>
+        <ul><li>El análisis estático ve cosas que las pruebas normales no ven; el dinámico confirma el impacto.</li><li>Las dependencias también son superficie de ataque, hay que revisarlas y actualizarlas.</li></ul>
       </div>
 
       <aside class="sidebar">
@@ -113,7 +112,6 @@
       </div>
       <div>
         <h3>Documento</h3>
-        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
         <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
         <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
       </div>

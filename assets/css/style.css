@@ -692,3 +692,24 @@ p { margin: 0 0 1em; }
   body { background: #fff; }
   .card { box-shadow: none; }
 }
+/* ---------- Aspecto sencillo, tipo documento ---------- */
+:root{
+  --navy-900:#111; --navy-800:#111; --navy-700:#222; --navy-600:#1a4d8f;
+  --navy-100:#f2f2f2; --gold-600:#444; --gold-500:#444; --gold-400:#444; --gold-100:#f7f7f7;
+}
+html, body{ background:#fff !important; color:#111 !important; }
+body{ font-family: Arial, Helvetica, sans-serif !important; }
+h1,h2,h3,h4,.hero h1,.page-hero h1{ font-family: Arial, Helvetica, sans-serif !important; letter-spacing:0 !important; color:#111 !important; }
+.eyebrow,.kicker,.badge,.badge-float,.seal,.id-card,.stats,.cta-band,.quote-banner{ display:none !important; }
+.hero,.page-hero{ background:#fff !important; color:#111 !important; padding-top:2rem !important; padding-bottom:1rem !important; }
+.hero *, .page-hero *{ color:#111 !important; }
+.hero-grid{ display:block !important; }
+.card,.panel,.module,.activity-card,.nav-card{ background:#fff !important; border:1px solid #ddd !important; border-radius:2px !important; box-shadow:none !important; }
+.thumb img{ border-radius:0 !important; }
+.btn{ background:#111 !important; border:1px solid #111 !important; color:#fff !important; border-radius:2px !important; box-shadow:none !important; }
+.btn-outline,.btn-ghost{ background:#fff !important; color:#111 !important; border:1px solid #111 !important; }
+.reveal{ opacity:1 !important; transform:none !important; transition:none !important; animation:none !important; }
+body > header, header, .site-header{ background:#fff !important; border-bottom:1px solid #ddd !important; box-shadow:none !important; }
+body > footer, footer{ background:#fff !important; color:#555 !important; border-top:1px solid #ddd !important; }
+a{ color:#1a4d8f !important; }
+.tag{ background:#f2f2f2 !important; color:#333 !important; border-color:#ddd !important; }

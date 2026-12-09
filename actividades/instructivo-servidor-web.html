@@ -43,13 +43,13 @@
     <p class="breadcrumb"><a href="../actividades.html">Actividades</a> / Instructivo del servidor web</p>
     <div class="detail-layout">
       <div class="prose">
-        <p class="lead">El instructivo documenta cómo construir el entorno de despliegue del proyecto desde cero, de modo que otro equipo pueda reproducirlo sin depender de conocimiento tácito.</p>
+        <p class="lead">El instructivo explica cómo montar desde cero el entorno donde se despliega el proyecto, para que otro equipo pueda repetirlo sin adivinar.</p>
         <h2>Arquitectura del entorno</h2>
 <p>Se utilizaron dos máquinas virtuales en VirtualBox: un servidor aplicativo (Ubuntu-Lab) con Apache y PHP, y un servidor de base de datos (Ubuntu-NEW) con MariaDB. Ambas ejecutan Ubuntu Server de 64 bits y se comunican por una red interna privada; el servidor aplicativo además tiene un adaptador NAT para acceso a Internet.</p><h2>Pasos documentados</h2>
 <ul><li>Creación y configuración de las máquinas virtuales: memoria, procesadores, disco y adaptadores de red.</li><li>Instalación de Apache y PHP en el servidor aplicativo.</li><li>Instalación y configuración de MariaDB en el servidor de base de datos.</li><li>Creación de la base de datos, el usuario de la aplicación y los permisos mínimos necesarios.</li><li>Despliegue de la aplicación web y prueba de conectividad entre ambos servidores.</li><li>Verificación del funcionamiento y solución de problemas comunes.</li></ul><h2>Criterio de seguridad</h2>
 <p>La separación entre el servidor aplicativo y el de base de datos reduce la superficie de ataque y permite aplicar permisos específicos a la cuenta de la aplicación. El instructivo evita el uso de credenciales administrativas en la web y documenta cada paso para que la configuración sea auditable y repetible.</p>
         <h2>Aprendizajes</h2>
-        <ul><li>Un despliegue reproducible es parte de la seguridad: reduce errores y facilita auditorías.</li><li>Separar aplicación y base de datos limita el impacto de una intrusión.</li><li>Documentar credenciales, permisos y puertos evita configuraciones inseguras por improvisación.</li><li>La verificación al final del montaje es tan importante como la instalación.</li></ul>
+        <ul><li>Si el despliegue se puede repetir, hay menos errores y se puede auditar.</li><li>Tener la aplicación y la base de datos separadas limita el daño de una intrusión.</li></ul>
       </div>
 
       <aside class="sidebar">
@@ -113,7 +113,6 @@
       </div>
       <div>
         <h3>Documento</h3>
-        <a href="../pdf/Portafolio-Ciberseguridad-V-Daniel-Gomez.pdf">Descargar portafolio en PDF</a>
         <a href="https://daniel-cpu33.github.io/ciberseguridad-v-portafolio/" target="_blank" rel="noopener">Sitio publicado en GitHub Pages</a>
         <p class="small" style="margin-top:.8rem">Contenido académico. Documentos con fines de evaluación; no indexado en buscadores.</p>
       </div>
